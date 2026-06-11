@@ -1,0 +1,9 @@
+node_modules/
+dist/
+build/
+.env
+/.env.local
+client/node_modules/
+server/node_modules/
+coverage/
+*.log
